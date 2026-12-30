@@ -1279,6 +1279,7 @@ Some of the things here are from the sources below.
 ## Related
 - https://prism-break.org/en/
 - https://www.privacytools.io/
+- [Altworthy](https://altworthy.com/) — Compare alternatives to Big Tech apps by ownership, location and license.
 - https://www.reddit.com/r/privacy/
 
 <div align="center">
